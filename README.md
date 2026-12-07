@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/zeexz/zeexz/main/assets/header.svg" alt="Gihan Hemachandra — QA Engineer / SDET" width="880" />
+<img src="https://raw.githubusercontent.com/gihanhemachandra/gihanhemachandra/main/assets/header.svg" alt="Gihan Hemachandra — QA Engineer / SDET" width="880" />
 
 **Computer Science @ SCU · Colombo, Sri Lanka · Open to QA / SDET internships**
 
@@ -49,10 +49,10 @@ export default defineConfig({
 
 | Status | Project | Description | Stack |
 |:------:|---------|-------------|-------|
-| ✅ `passed` | **[SauceDemo QA Suite](https://github.com/zeexz/SauceDemo-QA-Suite)** | End-to-end quality assurance project for saucedemo.com, covering the complete shopping flow | Playwright · E2E · UI Testing |
-| ✅ `passed` | **[leakscan](https://github.com/zeexz/leakscan)** | Fast, local-first CLI for detecting leaked secrets, API keys and credentials across files, Git history and environment variables | Go · CLI · Security |
-| ✅ `passed` | **[Kumana Safari Web](https://github.com/zeexz/kumana-safari-web)** | Commercial website built and maintained in production for a safari tour business — [gokumana.com](https://gokumana.com) | HTML · CSS · JS · GitHub Pages |
-| ✅ `passed` | **[Smart Wallet](https://github.com/zeexz/Smart-Wallet)** | Personal finance tracker for managing income, expenses and budgets | JavaScript · Finance |
+| ✅ `passed` | **[SauceDemo QA Suite](https://github.com/gihanhemachandra/SauceDemo-QA-Suite)** | End-to-end quality assurance project for saucedemo.com, covering the complete shopping flow | Playwright · E2E · UI Testing |
+| ✅ `passed` | **[leakscan](https://github.com/gihanhemachandra/leakscan)** | Fast, local-first CLI for detecting leaked secrets, API keys and credentials across files, Git history and environment variables | Go · CLI · Security |
+| ✅ `passed` | **[Kumana Safari Web](https://github.com/gihanhemachandra/kumana-safari-web)** | Commercial website built and maintained in production for a safari tour business — [gokumana.com](https://gokumana.com) | HTML · CSS · JS · GitHub Pages |
+| ✅ `passed` | **[Smart Wallet](https://github.com/gihanhemachandra/Smart-Wallet)** | Personal finance tracker for managing income, expenses and budgets | JavaScript · Finance |
 
 <details>
 <summary><b>📋 Professional summary</b></summary>
@@ -88,7 +88,7 @@ risk-based, measurable, and built into the delivery process from the start.
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,java,js,ts,go,kotlin,html,css,git,github,githubactions,postman,selenium,linux,vscode&perline=8)](https://github.com/zeexz)
+[![My Skills](https://skillicons.dev/icons?i=python,java,js,ts,go,kotlin,html,css,git,github,githubactions,postman,selenium,linux,vscode&perline=8)](https://github.com/gihanhemachandra)
 
 </div>
 
@@ -105,10 +105,10 @@ risk-based, measurable, and built into the delivery process from the start.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zeexz&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeexz&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gihanhemachandra&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gihanhemachandra&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=zeexz&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=gihanhemachandra&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
 </div>
 
