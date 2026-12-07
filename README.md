@@ -1,123 +1,26 @@
-<div align="center">
+# Gihan Hemachandra
 
-<img src="https://raw.githubusercontent.com/gihanhemachandra/gihanhemachandra/main/assets/header.svg" alt="Gihan Hemachandra — QA Engineer / SDET" width="880" />
+Computer Science student at SLIIT, Sri Lanka.
+I'm learning software QA from scratch and looking for a QA intern role.
 
-**Computer Science @ SCU · Colombo, Sri Lanka · Open to QA / SDET internships**
+## What I'm doing now
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gihan-hemachandra-2b3a8026a/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/gihan_hema)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prabhashwaragihan@gmail.com)
+- Manual testing: test cases, bug reports, severity vs priority
+- Tools I'm learning by using them: Jira, Postman, Playwright (JavaScript)
+- Building my test cases and first Playwright tests on SauceDemo
 
-</div>
+## Projects
 
----
+**[gokumana.com](https://gokumana.com)** — Website I built and maintain for a Kumana National Park safari business. Live site, real customers, mostly mobile users.
+Repo: [kumana-safari-web](https://github.com/gihanhemachandra/kumana-safari-web)
 
-### ⚙️ `gihan.config.ts` — profile at a glance
+**[SauceDemo-QA-Suite](https://github.com/gihanhemachandra/SauceDemo-QA-Suite)** — My QA practice project. Manual test cases first, Playwright tests being added as I learn.
 
-```ts
-import { defineConfig } from "@gihan/profile";
+## Background
 
-export default defineConfig({
-  name: "Gihan Hemachandra",
-  role: "QA Engineer / SDET",
-  location: "Colombo, Sri Lanka",
-  education: "BSc Computer Science — SCU",
+I started in cybersecurity and did a lot of certifications there, then switched to QA after looking honestly at intern openings in Sri Lanka. That security background helps how I think about testing, but I'm building QA skills properly, step by step.
 
-  focus: [
-    "Web & API test automation",
-    "Test design and quality strategy",
-    "AI / ML applied to software testing",
-  ],
+## Contact
 
-  projects: ["sauceDemo-QA", "leakscan", "kumana-web", "smart-wallet"],
-
-  use: {
-    trace: "on-first-retry",
-    screenshot: "only-on-failure",
-    reporting: "detailed, evidence-based",
-  },
-
-  openTo: ["QA Intern", "Junior QA Engineer", "SDET Intern"],
-});
-```
-
----
-
-### 🧪 Featured work — `projects.spec.ts`
-
-> Selected projects, presented as a test run — each one is live on GitHub
-
-| Status | Project | Description | Stack |
-|:------:|---------|-------------|-------|
-| ✅ `passed` | **[SauceDemo QA Suite](https://github.com/gihanhemachandra/SauceDemo-QA-Suite)** | End-to-end quality assurance project for saucedemo.com, covering the complete shopping flow | Playwright · E2E · UI Testing |
-| ✅ `passed` | **[leakscan](https://github.com/gihanhemachandra/leakscan)** | Fast, local-first CLI for detecting leaked secrets, API keys and credentials across files, Git history and environment variables | Go · CLI · Security |
-| ✅ `passed` | **[Kumana Safari Web](https://github.com/gihanhemachandra/kumana-safari-web)** | Commercial website built and maintained in production for a safari tour business — [gokumana.com](https://gokumana.com) | HTML · CSS · JS · GitHub Pages |
-| ✅ `passed` | **[Smart Wallet](https://github.com/gihanhemachandra/Smart-Wallet)** | Personal finance tracker for managing income, expenses and budgets | JavaScript · Finance |
-
-<details>
-<summary><b>📋 Professional summary</b></summary>
-
-<br>
-
-Computer Science student at SCU, based in Colombo, specialising in quality engineering.
-I work across manual testing fundamentals, test design, and automation for web and APIs,
-and I am applying machine learning to practical testing problems — including flaky-test
-detection, visual regression, and test-case generation.
-
-My goal is a QA Engineer / SDET role where testing is treated as engineering:
-risk-based, measurable, and built into the delivery process from the start.
-
-</details>
-
-<details>
-<summary><b>🔍 My approach to testing</b></summary>
-
-<br>
-
-1. **Understand the risk first** — prioritise what would affect users most, not just what is easy to automate
-2. **Design before automating** — test cases, boundaries, and negative paths come before code
-3. **Automate the regression, explore the unknown** — automation for repeatability, exploratory testing for discovery
-4. **Measure the suite** — pass rate, run time, and flakiness are tracked, not assumed
-5. **Document findings clearly** — precise steps, expected vs. actual results, and supporting evidence
-
-</details>
-
----
-
-### 🛠️ Technical skills
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=python,java,js,ts,go,kotlin,html,css,git,github,githubactions,postman,selenium,linux,vscode&perline=8)](https://github.com/gihanhemachandra)
-
-</div>
-
-| Area | Tools & technologies |
-|------|----------------------|
-| **Quality Engineering** | Test Planning · Test Case Design · Bug Reporting · Regression Testing · Exploratory Testing |
-| **Test Automation** | Playwright · Selenium · REST Assured · Postman · GitHub Actions (CI) · Page Object Model |
-| **AI / Machine Learning** | Python · pandas · scikit-learn · Data Preprocessing · Model Evaluation |
-| **Languages** | Java · Python · JavaScript · Go · Kotlin |
-
----
-
-### 📊 GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gihanhemachandra&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gihanhemachandra&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=gihanhemachandra&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
-
-</div>
-
----
-
-<div align="center">
-
-**Open to QA / SDET opportunities — I welcome a conversation about testing, automation, or ML.**
-
-[LinkedIn](https://www.linkedin.com/in/gihan-hemachandra-2b3a8026a/) · [X / @gihan_hema](https://x.com/gihan_hema) · [Email](mailto:prabhashwaragihan@gmail.com)
-
-</div>
+- LinkedIn: https://www.linkedin.com/in/gihanhemachandra/
+- Links: https://linktr.ee/Gihanprabhashwara
