@@ -18,7 +18,7 @@ Repo: [kumana-safari-web](https://github.com/gihanhemachandra/kumana-safari-web)
 
 ## Background
 
-I started in cybersecurity and did a lot of certifications there, then switched to QA after looking honestly at intern openings in Sri Lanka. That security background helps how I think about testing, but I'm building QA skills properly, step by step.
+I also have a huge interest in cybersecurity, and spent time learning it and earning certifications. That helps how I think about risk, security, and how software can break — which I bring to my QA work.
 
 ## Contact
 
