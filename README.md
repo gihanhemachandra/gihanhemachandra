@@ -18,7 +18,7 @@ Repo: [kumana-safari-web](https://github.com/gihanhemachandra/kumana-safari-web)
 
 ## Background
 
-I also have a huge interest in cybersecurity, and spent time learning it and earning certifications. That helps how I think about risk, security, and how software can break — which I bring to my QA work.
+I also have a huge interest in cybersecurity, and spent time learning it and earning certifications. That helps how I think about risk, security, and how software can break which I bring to my QA work.
 
 ## Contact
 
