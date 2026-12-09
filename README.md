@@ -16,6 +16,11 @@ Repo: [kumana-safari-web](https://github.com/gihanhemachandra/kumana-safari-web)
 
 **[SauceDemo-QA-Suite](https://github.com/gihanhemachandra/SauceDemo-QA-Suite)** — My QA practice project. Manual test cases first, Playwright tests being added as I learn.
 
+## Open source contributions
+
+- [Commune](https://github.com/Haseeb-MernStack/commune/pull/656) — grouped the CodeQL actions in Dependabot so they update together instead of failing separately. Merged Dec 2026.
+- [matheesh25/OOP](https://github.com/matheesh25/OOP/pull/1) — merged pull request, Jun 2025.
+
 ## Background
 
 I also have a huge interest in cybersecurity, and spent time learning it and earning certifications. That helps how I think about risk, security, and how software can break which I bring to my QA work.
