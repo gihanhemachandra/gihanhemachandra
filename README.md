@@ -19,7 +19,6 @@ Repo: [kumana-safari-web](https://github.com/gihanhemachandra/kumana-safari-web)
 ## Open source contributions
 
 - [Commune](https://github.com/Haseeb-MernStack/commune/pull/656) — grouped the CodeQL actions in Dependabot so they update together instead of failing separately. Merged Dec 2026.
-- [matheesh25/OOP](https://github.com/matheesh25/OOP/pull/1) — merged pull request, Jun 2025.
 
 ## Background
 
