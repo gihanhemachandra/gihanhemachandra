@@ -26,7 +26,7 @@ Repo: [kumana-safari-web](https://github.com/gihanhemachandra/kumana-safari-web)
 
 **Latest merged contribution:** [ShaftHQ/shafthq.github.io#1224](https://github.com/ShaftHQ/shafthq.github.io/pull/1224)
 
-**In review now:** [cozystack/cozystack#5657](https://github.com/cozystack/cozystack/pull/5657), [SeleniumHQ/seleniumhq.github.io#3037](https://github.com/SeleniumHQ/seleniumhq.github.io/pull/3037)
+**In review now:** [wso2/agent-manager#2945](https://github.com/wso2/agent-manager/pull/2945), [cozystack/cozystack#5657](https://github.com/cozystack/cozystack/pull/5657), [SeleniumHQ/seleniumhq.github.io#3037](https://github.com/SeleniumHQ/seleniumhq.github.io/pull/3037)
 
 **QA suite:** 25 manual test cases, 7 Playwright spec files
 
